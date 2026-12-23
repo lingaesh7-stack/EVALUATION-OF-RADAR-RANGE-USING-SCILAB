@@ -33,4 +33,5 @@ range at which a radar can detect a target.
 <img width="840" height="1489" alt="image" src="https://github.com/user-attachments/assets/5fc0d5e2-d2e3-4aa4-b302-836a4e69842a" />
 
 # RESULT
-![Uploading image.png…]()
+<img width="1600" height="1231" alt="image" src="https://github.com/user-attachments/assets/e98ff936-a18c-477c-879a-84564b0a86ef" />
+
